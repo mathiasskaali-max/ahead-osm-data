@@ -2,7 +2,7 @@
 
 Dette er **kun et OSM-avledet datasett**, ikke Ahead-appens kildekode eller operative database.
 
-Nedlasting: velg `osm-pilot-odbl-osm-only.json` i dette repositoriet, og bruk GitHubs **Download raw file**. Etter eventuell godkjent publisering kan filen også lastes ned fra den offentlige GitHub Releases-siden. Filen er ennå ikke publisert.
+Nedlasting: [last ned JSON-filen direkte](https://raw.githubusercontent.com/mathiasskaali-max/ahead-osm-data/main/osm-pilot-odbl-osm-only.json), eller velg `osm-pilot-odbl-osm-only.json` i dette repositoriet og bruk GitHubs **Download raw file**.
 
 Innhold: 49 teknisk gjennomgåtte bensinstasjonsoppføringer i Vestfold fra OpenStreetMap/Overpass-uttrekk 2026-11-22 21:20:48 UTC. De syv uavklarte nærhetsparene er ikke med. Åpningsstatus er ukjent; listen dokumenterer ikke at stasjonene er åpne nå. Punkter for OSM `way` er representasjonssentroider, ikke dokumenterte innkjøringer eller pumper. Ingen drivstoffpriser, brukerdata eller apphemmeligheter inngår.
 
@@ -13,5 +13,3 @@ Proveniens: JSON-filen inneholder kilde-snapshotets SHA-256 og utvalgsmanifestet
 SHA-256 for den godkjente, uendrede filen `osm-pilot-odbl-osm-only.json`:
 
 `9272E8AFE28EFBEEB79B0CEF9448FCA82E0926EFF146327FFBE014759E32B746`
-
-Dette lokale klargjøringsområdet er **ikke et Git-repositorium**. Opprettelse av offentlig repo og publisering krever særskilt godkjenning.
